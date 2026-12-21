@@ -64,6 +64,7 @@ function blooikos_core_bootstrap() {
 	require_once __DIR__ . '/includes/graphql/anonymous.php';
 	require_once __DIR__ . '/includes/graphql/registration.php';
 	require_once __DIR__ . '/includes/graphql/visibility.php';
+	require_once __DIR__ . '/includes/content/services-cta.php';
 	require_once __DIR__ . '/includes/graphql/values.php';
 	require_once __DIR__ . '/includes/graphql/validation.php';
 	if ( defined( 'WP_CLI' ) && WP_CLI ) {
